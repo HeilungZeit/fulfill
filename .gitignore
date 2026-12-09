@@ -1,0 +1,14 @@
+# Test binaries and coverage
+*.test
+*.out
+coverage.*
+*.prof
+
+# Workspace files (local only)
+go.work
+go.work.sum
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
